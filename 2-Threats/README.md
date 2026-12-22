@@ -21,9 +21,9 @@ There are a lot of ways of conceptualizing the threats in this space, and none a
 2. Text and words
 3. Fake content (which is broader than mis-information)
 4. Bullying
-   i. Online hate, harrassment and abuse
-   ii. Harrassment of researchers
-6. An actor-centric approach
+   1. Online hate, harassment and abuse
+   2. Harassment of researchers
+7. An actor-centric approach
 
 A 2025 paper [Threat Me Right: A Human HARMS Threat Model for Technical Systems](https://arxiv.org/abs/2502.07116) presents a model of five elements: Harassment, Access and infiltration, Restrictions, Manipulation and tampering, and Surveillance. 
 
@@ -106,7 +106,7 @@ An academic [Systemization of Knowledge paper](https://zakird.com/papers/abuse_s
 
 (The list above is a sampling.)
 
-## Harrassment of Researchers
+## Harassment of Researchers
 An academic paper, [I'm a Professor, which isn't usually a dangerous job": Internet-Facilitated Harassment and its Impact on Researchers](https://arxiv.org/abs/2104.11145) presents a summary of vectors through which their interviewees had been subjected to attacks including:
 
 * Academic (Censorship, Interference with career)
@@ -115,16 +115,19 @@ An academic paper, [I'm a Professor, which isn't usually a dangerous job": Inter
 * Media (blogs, news sites, television)
 * Online Hate (4chan, email, facebook, twitter, youtube, zoom bombing)
 * Phone calls 
-* Reputational attacks (gotcha abiting, slander campaigns)
+* Reputational attacks (gotcha baiting, slander campaigns)
 * Snail mail (objects, letters, packages)
 * Threats (blackmail, physical violence)
  
-This work differs from the hate, harrassment and abuse work in that it is empirically derived from abuse experienced by participants, and those participants were all academics.
+This work differs from the hate, harassment and abuse work in that it is empirically derived from abuse experienced by participants, and those participants were all academics.
 
 ## Stubs to be expanded
 
 ### Fake news
 There's work to mine by at least Kate Starbird and Craig Silverman.
+
+### Using houses for parties ('Disruptive gatherings')
+Airbnb's anti-party approach: [How Airbnb screens for potential disruptive gathering risk](https://www.airbnb.ca/help/article/3280) and [Airbnb launches 'elevated' anti-party tech; hundreds of B.C. parties deterred last year](https://dailyhive.com/vancouver/airbnb-bc-vancouver-parties) "[Airbnb uses] automated processes to look for signals that suggest the booking may present a higher risk for a potential disruptive gathering. These signals may include, but are not limited to, data related to a guest's reservation, guest's account history, the listing itself, and message thread topics."
 
 ### Elections 
 At Facebook's F8 Conference in 2018, Alex Stamos presented a taxomony:  
