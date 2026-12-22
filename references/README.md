@@ -5,6 +5,8 @@ This file is a simple list for now, with keys of the form
 AuthorYear.  AuthorYear has the nice property of being human readable
 without jumping to a table, which labels like "[15]" lack.
 
+[Ali26] Amir Ali, [Airbnb launches 'elevated' anti-party tech](https://dailyhive.com/vancouver/airbnb-bc-vancouver-parties), Dec 21, 2026, The Daily Hive. See also [How Airbnb screens for potential disruptive gathering risk](https://www.airbnb.ca/help/article/3280).
+
 [Amnesty18] Amnesty International, [Troll Patrol Findings: Using Crowdsourcing, Data Science & Machine Learning to
 Measure Violence and Abuse against Women on Twitter](https://decoders.amnesty.org/projects/troll-patrol/findings), December 2018.  Used 2500 hours of volunteer time to label 288,000 tweets "mentioning 778 women politicians and journalist sin the UK and US" for problematic and abusive content for type of content (racism, threats, etc) in text, image or video)
 
